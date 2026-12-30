@@ -2,6 +2,8 @@
 
 Educational committee reports, strikes, suspension, order-independent combine. Not BLS.
 
+A report on the deadline still counts. One second later is late. Four strikes do not suspend an oracle. The fifth does. [ON-THE-DEADLINE.md](ON-THE-DEADLINE.md).
+
 | Doc | Role |
 | --- | --- |
 | [EDUCATION.md](EDUCATION.md) | Quorum lifecycle |
